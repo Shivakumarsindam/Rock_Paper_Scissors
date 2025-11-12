@@ -1,0 +1,1 @@
+A lightweight, responsive browser game that lets you play Rock — Paper — Scissors against a computer opponent. Built with plain HTML, CSS and vanilla JavaScript — great for beginners learning DOM manipulation, event handling and game logic.
